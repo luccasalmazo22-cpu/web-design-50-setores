@@ -4,6 +4,15 @@ Escolha um setor no [índice](#setores) para ver o que o site precisa resolver, 
 
 **[Fichas dos setores](guias/setores.md) · [Modelo de briefing](modelos/briefing.md) · [Checklist de publicação](modelos/checklist.md)**
 
+## Skill de web design
+
+Adicionamos uma skill portátil para IAs, com fluxo de trabalho, modelos e critérios de qualidade.
+
+- [Instruções para IA (Markdown)](skills/web-design-pro/SKILL.md)
+- [Versão em PDF](skills/web-design-pro/web-design-pro.pdf)
+
+O Markdown é o formato preferido para fornecer instruções a uma IA. O PDF serve para leitura e compartilhamento.
+
 ## Como usar em um projeto
 
 Uma [imobiliária](guias/setores.md#02-imobiliárias), por exemplo, quer gerar pedidos de visita. Comece pelo caminho de quem procura um imóvel.
