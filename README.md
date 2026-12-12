@@ -1,5 +1,18 @@
 # Web design para 50 setores
 
+[English](README.en.md) · [Roadmap](ROADMAP.md) · [Contribuir](CONTRIBUTING.md) · [Demonstrações](docs/index.html) · [Integração com IA](docs/ai.md) · [Documentação técnica](docs/technical.md)
+
+Uma biblioteca pública de métodos, referências e exemplos para criar sites comerciais com qualidade verificável. Projeto em desenvolvimento; não há alegação de adoção ou resultados comerciais comprovados.
+
+## Comece aqui
+
+1. Escolha uma ficha de setor abaixo.
+2. Preencha o briefing e use a skill para planejar a solução.
+3. Experimente as demos em `docs/` (abra `index.html` ou execute `python -m http.server 8000` na raiz e acesse `/docs/`).
+4. Adapte os templates e valide com a checklist.
+
+A proposta de licença para código original está em [LICENSING.md](LICENSING.md); não se presume licença sobre materiais de terceiros.
+
 Escolha um setor no [índice](#setores) para ver o que o site precisa resolver, quais informações destacar e que ação propor ao visitante. Cada ficha reúne os três PDFs e traz dez buscas de referências visuais.
 
 **[Fichas dos setores](guias/setores.md) · [Modelo de briefing](modelos/briefing.md) · [Checklist de publicação](modelos/checklist.md)**
