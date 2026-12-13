@@ -2,7 +2,11 @@
 
 [Índice de setores](../README.md#setores) · [Briefing](../modelos/briefing.md) · [Checklist de publicação](../modelos/checklist.md)
 
-Cada ficha combina a vantagem comercial do ranking, o objetivo do guia de pesquisa e a proposta de interface do manual. As notas são avaliações qualitativas. O ranking usa S para potencial excepcional, A para muito alto e B para alto.
+Comece pela **pergunta do visitante**. Ela decide o que aparece primeiro na página. As linhas "Pergunta", "O que responde na tela" e "Erro comum" são hipóteses editoriais deste repositório: confirme com clientes reais antes de construir.
+
+Benefício, conteúdo e ação principal vêm dos três PDFs. As notas também são opinião editorial, sem cálculo por trás. A diferença entre 98 e 97 não mede nada. Use o grupo como ordem de leitura: S para potencial excepcional, A para muito alto e B para alto.
+
+Três setores têm guia completo e demonstração: [clínica odontológica](clinica-odontologica.md), [imobiliária](imobiliaria.md) e [usinagem](usinagem.md). Os outros 47 têm ficha curta.
 
 Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia original. Compare as referências pelo que ajudam o visitante a fazer e valide a proposta com o público do projeto.
 
@@ -12,9 +16,14 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **O que vai acontecer na minha primeira consulta?** |
+| O que responde na tela | Motivo da visita e dente marcado num desenho mostram as etapas, o tempo, quem atende e o que levar |
+| Erro comum | Abrir com sorriso de banco de imagens e deixar endereço, convênio e horário no rodapé |
 | Benefício para o negócio | Agendamentos e apresentação de tratamentos |
 | Conteúdo e interface | Editorial acolhedor · especialidades, equipe e localização |
 | Ação principal | **Solicitar agendamento** |
+
+**Setor completo:** [guia](clinica-odontologica.md) · [demonstração](../docs/demos/clinica.html)
 
 | Buscas 1 a 5 | Buscas 6 a 10 |
 | --- | --- |
@@ -32,9 +41,14 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Esse imóvel serve para a minha rotina?** |
+| O que responde na tela | Custo mensal já somado, sol em cada cômodo por horário e filtros que continuam ativos na volta |
+| Erro comum | Esconder preço ou condomínio e perder os filtros quando a pessoa volta para a lista |
 | Benefício para o negócio | Catálogo de imóveis e captação de compradores |
 | Conteúdo e interface | Catálogo com filtros de preço, bairro, tipo e ficha de imóvel |
 | Ação principal | **Agendar visita** |
+
+**Setor completo:** [guia](imobiliaria.md) · [demonstração](../docs/demos/imobiliaria.html)
 
 | Buscas 1 a 5 | Buscas 6 a 10 |
 | --- | --- |
@@ -52,6 +66,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Esse médico atende o meu caso e o meu convênio?** |
+| O que responde na tela | Busca por especialidade e convênio, com profissional, registro e próxima data na mesma linha |
+| Erro comum | Listar especialidades sem dizer quem atende, onde e por qual convênio |
 | Benefício para o negócio | Credibilidade e agendamento de consultas |
 | Conteúdo e interface | Layout claro · especialidades, profissionais e canais de atendimento |
 | Ação principal | **Agendar consulta** |
@@ -72,6 +89,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto da minha conta de luz isso cobre?** |
+| O que responde na tela | Valor da conta e cidade viram faixa de painéis e área de telhado, com a conta visível |
+| Erro comum | Prometer economia sem mostrar consumo, telhado e tarifa usados no cálculo |
 | Benefício para o negócio | Geração de orçamentos de alto valor |
 | Conteúdo e interface | Visual técnico · projetos, etapas e formulário de dimensionamento inicial |
 | Ação principal | **Solicitar análise** |
@@ -92,6 +112,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Em que ponto está a obra e o que recebo na entrega?** |
+| O que responde na tela | Linha do tempo com fotos datadas, planta e memorial descritivo de cada empreendimento |
+| Erro comum | Misturar imagem de computador e foto real sem avisar qual é qual |
 | Benefício para o negócio | Apresentação de empreendimentos e projetos |
 | Conteúdo e interface | Portfólio de obras, estágio de empreendimentos e ficha técnica |
 | Ação principal | **Consultar empreendimento** |
@@ -112,6 +135,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Esse procedimento é para mim e quem faz?** |
+| O que responde na tela | Indicação, contraindicação, duração, recuperação e nome de quem executa, lado a lado |
+| Erro comum | Usar antes e depois como argumento principal sem conferir as regras do conselho de quem executa |
 | Benefício para o negócio | Divulgação de procedimentos e agendamentos |
 | Conteúdo e interface | Design clean · procedimentos, indicações e profissionais · publicidade regular |
 | Ação principal | **Agendar avaliação** |
@@ -132,6 +158,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto tempo minha casa fica em obra e em que ordem?** |
+| O que responde na tela | Escolha do cômodo mostra etapas, prazo típico e o que o morador precisa decidir antes |
+| Erro comum | Mostrar só o resultado final, sem escopo, prazo e o que ficou de fora |
 | Benefício para o negócio | Portfólio e solicitação de orçamentos |
 | Conteúdo e interface | Galerias de projetos, escopo e processo de trabalho |
 | Ação principal | **Solicitar orçamento** |
@@ -152,6 +181,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Esse escritório já resolveu um problema como o meu?** |
+| O que responde na tela | Projetos filtrados por terreno, área ou uso, com o problema escrito antes das fotos |
+| Erro comum | Galeria sem legenda: ninguém sabe o que foi decidido nem por quê |
 | Benefício para o negócio | Portfólio profissional e atração de projetos |
 | Conteúdo e interface | Composição editorial · fotografias grandes e estudos de caso |
 | Ação principal | **Conversar sobre projeto** |
@@ -172,6 +204,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto custa nas minhas datas, com tudo incluído?** |
+| O que responde na tela | Datas primeiro, preço total por quarto e regra de cancelamento ao lado do botão |
+| Erro comum | Anunciar “a partir de” e revelar a taxa no último passo |
 | Benefício para o negócio | Reservas diretas e menor dependência de plataformas |
 | Conteúdo e interface | Fotografias do local, quartos, políticas e disponibilidade real |
 | Ação principal | **Consultar disponibilidade** |
@@ -192,6 +227,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Meu caso é com vocês e o que preciso reunir?** |
+| O que responde na tela | Página por situação, em linguagem comum, com lista de documentos e quem atua na área |
+| Erro comum | Prometer resultado ou pressionar. A publicidade da advocacia segue regras da OAB |
 | Benefício para o negócio | Autoridade e divulgação profissional informativa |
 | Conteúdo e interface | Identidade sóbria · áreas de atuação, equipe e conteúdo informativo |
 | Ação principal | **Consultar canais de contato** |
@@ -212,6 +250,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Cabe no meu espaço e quanto custa, mais ou menos?** |
+| O que responde na tela | Medida da parede vira desenho com módulos e faixa de preço por acabamento |
+| Erro comum | Pedir orçamento sem dar nenhuma noção de preço |
 | Benefício para o negócio | Exposição de projetos e geração de orçamentos |
 | Conteúdo e interface | Portfólio por ambiente, acabamento e processo de medição |
 | Ação principal | **Solicitar projeto** |
@@ -232,6 +273,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Qual aparelho serve para o meu quarto?** |
+| O que responde na tela | Área, sol e número de pessoas viram faixa de BTU/h, com a conta visível |
+| Erro comum | Listar marcas e deixar o cliente adivinhar a potência |
 | Benefício para o negócio | Contratos de instalação e manutenção |
 | Conteúdo e interface | Serviços por necessidade, região atendida e manutenção |
 | Ação principal | **Pedir orçamento** |
@@ -252,6 +296,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Esse carro está inteiro e cabe no meu bolso?** |
+| O que responde na tela | Fotos dos defeitos, histórico de revisão e custo total do financiamento na mesma ficha |
+| Erro comum | Manter carro vendido no ar ou esconder a quilometragem |
 | Benefício para o negócio | Estoque digital e captação de compradores |
 | Conteúdo e interface | Estoque filtrável, fotos, preço e ficha de cada veículo |
 | Ação principal | **Consultar veículo** |
@@ -272,6 +319,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quais pontos da minha casa ficam descobertos?** |
+| O que responde na tela | Planta simples em que a pessoa marca portas e janelas e vê o que cada equipamento cobre |
+| Erro comum | Vender pelo medo e não dizer o que acontece quando o alarme dispara |
 | Benefício para o negócio | Venda de instalações e contratos recorrentes |
 | Conteúdo e interface | Soluções por imóvel, instalação, monitoramento e suporte |
 | Ação principal | **Solicitar visita técnica** |
@@ -292,6 +342,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto vou pagar por mês e o que está incluído?** |
+| O que responde na tela | Tipo de empresa, faturamento e funcionários viram lista do que é entregue e do que é cobrado à parte |
+| Erro comum | Falar de “soluções completas” e não listar prazos e obrigações |
 | Benefício para o negócio | Aquisição de clientes com contratos mensais |
 | Conteúdo e interface | Páginas por perfil de empresa, serviços e processo de abertura |
 | Ação principal | **Conversar com especialista** |
@@ -312,6 +365,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Isso é urgente? Vocês atendem agora?** |
+| O que responde na tela | Aberto ou fechado neste momento, telefone grande e sinais que pedem atendimento imediato |
+| Erro comum | Anunciar 24 horas sem ter plantão real |
 | Benefício para o negócio | Agendamentos e divulgação de especialidades |
 | Conteúdo e interface | Equipe, especialidades, horário e informações de emergência reais |
 | Ação principal | **Agendar atendimento** |
@@ -332,6 +388,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Que bicho é esse e o produto é seguro aqui em casa?** |
+| O que responde na tela | Escolha pelo desenho do inseto mostra método, tempo fora de casa e cuidado com crianças e animais |
+| Erro comum | Assustar com foto de praga e não dizer quando dá para voltar para casa |
 | Benefício para o negócio | Captação de clientes com necessidades urgentes |
 | Conteúdo e interface | Serviços por problema, região atendida e orientações de segurança |
 | Ação principal | **Solicitar atendimento** |
@@ -352,6 +411,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Vocês levam minha carga nesse trecho e em quantos dias?** |
+| O que responde na tela | Origem, destino, peso e volume viram prazo e tipo de veículo, com o que não é transportado |
+| Erro comum | Pintar o mapa inteiro sem dizer onde há filial e onde há parceiro |
 | Benefício para o negócio | Solicitação de cotações e contratos empresariais |
 | Conteúdo e interface | Rotas atendidas, tipo de carga, capacidades e cotação |
 | Ação principal | **Solicitar cotação** |
@@ -372,6 +434,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Cabe no meu quintal e quanto custa manter?** |
+| O que responde na tela | Medida do terreno mostra os modelos na mesma escala, com litros, obra e custo mensal |
+| Erro comum | Usar foto de resort para vender piscina de quintal |
 | Benefício para o negócio | Portfólio e venda de projetos de alto valor |
 | Conteúdo e interface | Galeria por modelo, etapas, materiais e manutenção |
 | Ação principal | **Solicitar projeto** |
@@ -392,6 +457,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Que barulho é esse e quanto custa descobrir?** |
+| O que responde na tela | Escolha do sintoma mostra causas possíveis, preço do diagnóstico e tempo na oficina |
+| Erro comum | Dar diagnóstico fechado sem ver o carro |
 | Benefício para o negócio | Busca local e agendamento de serviços |
 | Conteúdo e interface | Serviços por problema, marcas atendidas e endereço |
 | Ação principal | **Agendar serviço** |
@@ -412,6 +480,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Como é um dia do meu filho aí?** |
+| O que responde na tela | Rotina hora a hora por idade, com turno, refeição, adaptação e mensalidade |
+| Erro comum | Falar de metodologia sem mostrar a sala, a rotina e o preço |
 | Benefício para o negócio | Captação de alunos e matrículas |
 | Conteúdo e interface | Metodologia, etapas de ensino, infraestrutura e visita |
 | Ação principal | **Agendar visita** |
@@ -432,6 +503,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **O que acontece na avaliação e nas primeiras sessões?** |
+| O que responde na tela | Região do corpo marcada num desenho mostra avaliação, duração, roupa adequada e acesso ao prédio |
+| Erro comum | Prometer melhora em número fixo de sessões |
 | Benefício para o negócio | Agendamento e divulgação de especialidades |
 | Conteúdo e interface | Especialidades, equipe, acessibilidade e processo de atendimento |
 | Ação principal | **Solicitar agendamento** |
@@ -452,6 +526,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Conversa com as máquinas que eu já tenho?** |
+| O que responde na tela | Escolha de CLP, rede e sistema mostra integrações já feitas e o que exige estudo |
+| Erro comum | Desenho genérico de nuvem e engrenagem no lugar de protocolo e versão |
 | Benefício para o negócio | Captação de contratos industriais |
 | Conteúdo e interface | Arquitetura técnica, aplicações, integrações e cases |
 | Ação principal | **Falar com engenharia** |
@@ -472,6 +549,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **O que esse seguro não cobre?** |
+| O que responde na tela | Situações do dia a dia marcadas como coberta, parcial ou fora, com a franquia |
+| Erro comum | Pedir CPF antes de explicar a cobertura |
 | Benefício para o negócio | Solicitação de cotações e novos contratos |
 | Conteúdo e interface | Tipos de cobertura, perguntas frequentes e cotação contextual |
 | Ação principal | **Solicitar cotação** |
@@ -492,9 +572,14 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Minha peça cabe na máquina de vocês?** |
+| O que responde na tela | Medidas, tolerância e material viram desenho, peso e resposta máquina por máquina |
+| Erro comum | Escrever “alta precisão” sem nenhum número |
 | Benefício para o negócio | Apresentação da capacidade técnica e orçamentos |
 | Conteúdo e interface | Máquinas, tolerâncias reais, materiais e envio seguro de desenhos |
 | Ação principal | **Solicitar cotação técnica** |
+
+**Setor completo:** [guia](usinagem.md) · [demonstração](../docs/demos/industria.html)
 
 | Buscas 1 a 5 | Buscas 6 a 10 |
 | --- | --- |
@@ -512,6 +597,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Qual caminhão preciso e o que vocês embalam?** |
+| O que responde na tela | Lista de móveis por cômodo vira volume, tamanho do caminhão e itens com cuidado extra |
+| Erro comum | Orçar sem perguntar escada, elevador e distância até a porta |
 | Benefício para o negócio | Solicitação de orçamentos e contratação |
 | Conteúdo e interface | Origem/destino, escopo, embalagem e condições |
 | Ação principal | **Solicitar orçamento** |
@@ -532,6 +620,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **O que está incluído na visita?** |
+| O que responde na tela | Planta por cômodo com tarefas incluídas, opcionais e não feitas, por frequência |
+| Erro comum | Prometer “limpeza completa” sem lista. O cliente descobre no dia |
 | Benefício para o negócio | Contratos residenciais e empresariais |
 | Conteúdo e interface | Modalidades, frequência, equipe e cobertura geográfica |
 | Ação principal | **Pedir proposta** |
@@ -552,6 +643,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Essa pedra mancha? Aguenta panela quente?** |
+| O que responde na tela | Pedras comparadas por mancha, risco, calor e manutenção, com foto da chapa inteira |
+| Erro comum | Mostrar só a amostra pequena e calar que o veio muda de chapa para chapa |
 | Benefício para o negócio | Catálogo de materiais e projetos |
 | Conteúdo e interface | Catálogo de pedras, acabamentos, projetos e cuidados |
 | Ação principal | **Solicitar orçamento** |
@@ -572,6 +666,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Vocês fabricam nessa medida e instalam?** |
+| O que responde na tela | Vão, altura e uso viram desenho cotado, com perfil, acabamento e quem instala |
+| Erro comum | Juntar portão residencial e estrutura industrial sem separar os caminhos |
 | Benefício para o negócio | Apresentação de serviços e captação B2B |
 | Conteúdo e interface | Aplicações, materiais, capacidade e projetos |
 | Ação principal | **Solicitar orçamento técnico** |
@@ -592,6 +689,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **É perigoso? O que faço até vocês chegarem?** |
+| O que responde na tela | Sinais de risco com a primeira ação segura, área atendida e prazo real de chegada |
+| Erro comum | Ensinar conserto a leigo ou prometer urgência sem equipe |
 | Benefício para o negócio | Aquisição de clientes locais |
 | Conteúdo e interface | Serviços, área atendida, credenciais e canais de urgência reais |
 | Ação principal | **Solicitar visita** |
@@ -612,6 +712,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Qual equipamento dá conta do serviço e está livre na data?** |
+| O que responde na tela | Altura, peso ou área do serviço levam ao modelo, com agenda e preço por período |
+| Erro comum | Catálogo por código do fabricante, útil só para quem já sabe |
 | Benefício para o negócio | Catálogo e solicitação de reservas |
 | Conteúdo e interface | Catálogo por aplicação, condições e disponibilidade |
 | Ação principal | **Consultar locação** |
@@ -632,6 +735,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **De onde vem essa infiltração?** |
+| O que responde na tela | Corte da casa em que a pessoa aponta a mancha e vê origens possíveis e como confirmar |
+| Erro comum | Vender o produto antes de mostrar como se acha a causa |
 | Benefício para o negócio | Geração de orçamentos especializados |
 | Conteúdo e interface | Soluções por patologia, método, etapas e garantia real |
 | Ação principal | **Agendar avaliação** |
@@ -652,6 +758,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Que vidro vai aí e com que espessura?** |
+| O que responde na tela | Local e medida levam aos tipos adequados, com segurança e forma de fixação |
+| Erro comum | Deixar escolher o vidro só pela cor |
 | Benefício para o negócio | Exposição de projetos e orçamentos |
 | Conteúdo e interface | Projetos por ambiente, tipos de vidro e medidas |
 | Ação principal | **Pedir orçamento** |
@@ -672,6 +781,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Qual é o meu nível e quando consigo conversar?** |
+| O que responde na tela | Teste curto sem cadastro leva à turma, ao horário e ao que se aprende no nível |
+| Erro comum | Prometer fluência em meses sem falar de horas de estudo |
 | Benefício para o negócio | Captação de alunos e matrículas |
 | Conteúdo e interface | Cursos por nível, formato, turmas e metodologia |
 | Ação principal | **Solicitar informações** |
@@ -692,6 +804,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quando o sistema parar, quem atende e em quanto tempo?** |
+| O que responde na tela | Linha do tempo de um chamado, com prazo por gravidade e o que fica fora do contrato |
+| Erro comum | Listar siglas e parceiros e não dizer o horário do suporte |
 | Benefício para o negócio | Contratos empresariais e suporte recorrente |
 | Conteúdo e interface | Serviços, níveis de suporte, escopo e cases |
 | Ação principal | **Solicitar diagnóstico** |
@@ -712,6 +827,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Qual é o pedido mínimo e quando chega?** |
+| O que responde na tela | Tabela pesquisável com embalagem, pedido mínimo, estoque e prazo por região |
+| Erro comum | Exigir cadastro até para ver o nome dos produtos |
 | Benefício para o negócio | Catálogo digital e vendas empresariais |
 | Conteúdo e interface | Catálogo técnico, pedidos mínimos e atendimento B2B |
 | Ação principal | **Solicitar tabela/cotação** |
@@ -732,6 +850,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto produz e o que preciso ter no galpão?** |
+| O que responde na tela | Produção desejada leva ao modelo, com espaço, energia, ar comprimido e manual |
+| Erro comum | Trocar a ficha técnica pesquisável por um folheto em PDF |
 | Benefício para o negócio | Exposição técnica e pedidos de cotação |
 | Conteúdo e interface | Especificações, aplicações, vídeos, documentação e pós-venda |
 | Ação principal | **Falar com especialista** |
@@ -752,6 +873,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Cabe na minha rotina e como eu cancelo?** |
+| O que responde na tela | Horários livres da pessoa mostram aulas que encaixam, preço total e regra de saída |
+| Erro comum | Esconder fidelidade, matrícula ou cancelamento |
 | Benefício para o negócio | Venda de planos e captação de alunos |
 | Conteúdo e interface | Planos, instalações, modalidades, horários e condições |
 | Ação principal | **Conhecer planos** |
@@ -772,6 +896,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **O que tem hoje, quanto custa e está aberto?** |
+| O que responde na tela | Cardápio em texto com preço, restrição alimentar e “aberto agora” antes da foto grande |
+| Erro comum | Cardápio em PDF ou imagem, ruim no celular e mudo para leitor de tela |
 | Benefício para o negócio | Cardápio, reservas e pedidos diretos |
 | Conteúdo e interface | Cardápio acessível, preços, endereço e pedidos |
 | Ação principal | **Pedir ou reservar** |
@@ -792,6 +919,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Minha festa cabe aí nessa data?** |
+| O que responde na tela | Convidados e formato mostram as mesas na planta, com datas livres e itens do pacote |
+| Erro comum | Foto do salão vazio sem capacidade por tipo de evento |
 | Benefício para o negócio | Reservas e apresentação da estrutura |
 | Conteúdo e interface | Capacidade, fotos, pacotes, localização e agenda |
 | Ação principal | **Consultar data** |
@@ -812,6 +942,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Como ficam as fotos de um trabalho inteiro?** |
+| O que responde na tela | Um trabalho completo do começo ao fim, com quantidade, prazo e direitos de uso |
+| Erro comum | Mostrar só a melhor foto de cada trabalho, sem preço inicial nem prazo |
 | Benefício para o negócio | Portfólio e contratação de serviços |
 | Conteúdo e interface | Portfólio selecionado, categorias e processo criativo |
 | Ação principal | **Consultar disponibilidade** |
@@ -832,6 +965,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Vai sobreviver ao sol daqui e dar quanto trabalho?** |
+| O que responde na tela | Sol, espaço e tempo disponível levam a plantas com rega, poda e tamanho adulto |
+| Erro comum | Mostrar o jardim no dia da entrega e nunca um ano depois |
 | Benefício para o negócio | Portfólio e contratos de manutenção |
 | Conteúdo e interface | Portfólio, tipos de manutenção e área atendida |
 | Ação principal | **Solicitar visita** |
@@ -852,6 +988,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto eu compro para essa parede?** |
+| O que responde na tela | Medidas viram quantidade com sobra, estoque da loja e retirada |
+| Erro comum | Busca que só acha o nome exato do produto |
 | Benefício para o negócio | Catálogo e consultas de produtos |
 | Conteúdo e interface | Busca por categoria, especificações, estoque e retirada |
 | Ação principal | **Consultar produto** |
@@ -872,6 +1011,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **O que está incluído e o que eu pago lá?** |
+| O que responde na tela | Roteiro dia a dia com incluído, não incluído, documentos e regra de cancelamento |
+| Erro comum | Foto do destino sem data, transporte e hospedagem |
 | Benefício para o negócio | Venda de pacotes e reservas |
 | Conteúdo e interface | Roteiros, condições, inclusões, datas e atendimento |
 | Ação principal | **Consultar pacote** |
@@ -892,6 +1034,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Protege meu produto e qual é o lote mínimo?** |
+| O que responde na tela | Medidas e peso do produto viram modelo, desenho planificado e preço por quantidade |
+| Erro comum | Catálogo sem medida interna, que é a que importa |
 | Benefício para o negócio | Catálogo técnico e pedidos em escala |
 | Conteúdo e interface | Materiais, dimensões, aplicações e pedidos mínimos |
 | Ação principal | **Solicitar cotação** |
@@ -912,6 +1057,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Dá para ler de longe e quanto dura no sol?** |
+| O que responde na tela | Distância de leitura vira altura de letra, com material, durabilidade e autorização necessária |
+| Erro comum | Portfólio só com simulação, sem foto instalada na rua |
 | Benefício para o negócio | Portfólio e solicitação de orçamentos |
 | Conteúdo e interface | Portfólio por solução, materiais e processo |
 | Ação principal | **Solicitar orçamento** |
@@ -932,6 +1080,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Essa peça serve no meu carro?** |
+| O que responde na tela | Modelo, ano e motor primeiro. Depois, só o que serve, com código original e regra de troca |
+| Erro comum | Deixar comprar sem confirmar a compatibilidade |
 | Benefício para o negócio | Catálogo de peças e vendas online |
 | Conteúdo e interface | Filtros de compatibilidade, ficha, estoque e devolução |
 | Ação principal | **Consultar compatibilidade** |
@@ -952,6 +1103,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Tem horário hoje para o porte do meu bicho?** |
+| O que responde na tela | Porte e pelo mostram preço, duração do banho e horários livres |
+| Erro comum | Responder “sob consulta” para banho e tosa |
 | Benefício para o negócio | Venda de produtos e agendamento de serviços |
 | Conteúdo e interface | Produtos, serviços, agenda de banho/tosa e preços |
 | Ação principal | **Comprar ou agendar** |
@@ -972,6 +1126,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Quanto custa no meu cabelo e quem faz?** |
+| O que responde na tela | Serviço e comprimento mostram preço, duração e agenda de cada profissional |
+| Erro comum | Mandar para o WhatsApp só para descobrir o preço |
 | Benefício para o negócio | Agendamentos e fidelização |
 | Conteúdo e interface | Serviços, valores, horários, equipe e galeria autorizada |
 | Ação principal | **Agendar horário** |
@@ -992,6 +1149,9 @@ Os links abrem pesquisas no Pinterest. Os termos em inglês vêm do guia origina
 
 | Decisão | Sugestão |
 | --- | --- |
+| Pergunta do visitante | **Vai servir em mim?** |
+| O que responde na tela | Medidas da peça em centímetros, altura de quem veste na foto e troca explicada antes do carrinho |
+| Erro comum | Tabela P, M e G sem centímetros |
 | Benefício para o negócio | Comércio eletrônico e expansão geográfica |
 | Conteúdo e interface | Coleções, fotos em escala, medidas, variações e checkout |
 | Ação principal | **Comprar** |

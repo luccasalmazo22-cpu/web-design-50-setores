@@ -1,2 +1,75 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Exemplo educacional de web design: Clínica Horizonte."><title>Clínica Horizonte | Web Design 50</title><link rel="stylesheet" href="../assets/style.css"><script src="../assets/app.js" defer></script></head><body><a class="skip" href="#main">Ir ao conteúdo</a><header><strong>WEB DESIGN / 50</strong><nav aria-label="Principal"><a href="../index.html">Início</a><a href="../demos/clinica.html">Clínica</a><a href="../demos/imobiliaria.html">Imóveis</a><a href="../demos/industria.html">Indústria</a></nav></header><main id="main"><section class="hero"><span class="eyebrow">Demo fictícia · Saúde</span><h1>Cuidado com clareza.</h1><p>Conheça os serviços e simule uma solicitação de horário, sem enviar informações.</p><a class="button" href="#agenda">Consultar horários</a></section><h2>Especialidades de exemplo</h2><section class="grid"><article class="panel"><h3>Consulta inicial</h3><p>Informações sobre o atendimento.</p></article><article class="panel"><h3>Prevenção</h3><p>Orientação e acompanhamento.</p></article></section><div id="agenda"><section class="panel"><h2>Solicitar horário</h2><p>Simulação local. Não insira informações pessoais reais.</p><form data-demo><label for="service">Serviço</label><select id="service" required><option value="">Selecione</option><option>Consulta inicial</option><option>Prevenção</option></select><label for="period">Período</label><select id="period" required><option value="">Selecione</option><option>Manhã</option><option>Tarde</option></select><button type="submit">Simular solicitação</button><p role="status" aria-live="polite"></p></form></section></div></main><footer>Projeto educacional · Exemplos fictícios · <a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Repositório e documentação</a></footer></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Horizonte | Mostre onde dói</title>
+<meta name="description" content="Demonstração fictícia de clínica odontológica: escolha o motivo, marque o dente no desenho, veja como será a consulta e simule o agendamento.">
+<link rel="stylesheet" href="clinica/estilo.css">
+<script src="clinica/app.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#main">Ir ao conteúdo</a>
+<p class="aviso">Clínica fictícia, criada como exemplo. <a href="../index.html">Ver outras demonstrações</a></p>
+
+<header class="topo">
+  <a class="marca" href="#main" aria-label="Clínica Horizonte, início">
+    <svg viewBox="0 0 48 32" width="48" height="32" aria-hidden="true"><path d="M3 6c4 13 12 21 21 21S41 19 45 6" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+    Clínica Horizonte
+  </a>
+  <nav aria-label="Principal">
+    <a href="#consulta">A consulta</a>
+    <a href="#agenda">Horários</a>
+    <a href="#clinica">Como chegar</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="abertura">
+    <div class="abertura-texto">
+      <h1>Mostre onde dói e veja como será a consulta</h1>
+      <p>Escolha o motivo e toque no dente. Você vê quem atende, quanto tempo leva e o que acontece em cada etapa.</p>
+      <fieldset id="motivos"><legend>O que está acontecendo?</legend><div class="opcoes"></div></fieldset>
+      <p class="nota">Suas respostas ficam só nesta tela. Não vão para o endereço da página nem são enviadas.</p>
+    </div>
+    <div class="boca">
+      <svg id="arcada" viewBox="0 0 600 664" role="img" aria-label="Desenho dos dentes de cima e de baixo, como no espelho"></svg>
+      <label for="dente">Ou escolha o dente na lista</label>
+      <select id="dente"><option value="">Não sei dizer qual</option></select>
+    </div>
+  </section>
+
+  <section id="consulta" class="faixa" aria-labelledby="titulo-consulta">
+    <h2 id="titulo-consulta">Sua primeira consulta</h2>
+    <p id="resumo" class="resumo" role="status"></p>
+    <ol id="etapas" class="etapas"></ol>
+    <div id="urgencia" class="urgencia" hidden>
+      <h3>Vá a um pronto-socorro agora se tiver</h3>
+      <p>inchaço no rosto ou no pescoço com febre, dificuldade para engolir ou respirar, ou sangramento que não para.</p>
+    </div>
+    <div class="levar"><h3>Traga no dia</h3><ul id="levar"></ul></div>
+    <noscript><p>Esta demonstração precisa de JavaScript.</p></noscript>
+  </section>
+
+  <section id="agenda" class="agenda" aria-labelledby="titulo-agenda"><div class="faixa" id="caixa-agenda"><h2 id="titulo-agenda" tabindex="-1">Escolha o horário</h2></div></section>
+
+  <section id="clinica" class="clinica" aria-labelledby="titulo-clinica">
+    <img src="clinica/fotos/consultorio-1440.webp" srcset="clinica/fotos/consultorio-720.webp 720w, clinica/fotos/consultorio-1440.webp 1440w" sizes="(max-width: 860px) 100vw, 55vw" width="1440" height="960" loading="lazy" alt="Consultório odontológico claro, com cadeira reclinada e equipamentos">
+    <div>
+      <h2 id="titulo-clinica">Como chegar</h2>
+      <dl>
+        <div><dt>Endereço</dt><dd>Rua do Horizonte, 120, térreo. Endereço fictício.</dd></div>
+        <div><dt>Acesso</dt><dd>Entrada sem degrau e banheiro adaptado.</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sexta, das 8h às 18h. Sábado, das 8h às 12h.</dd></div>
+        <div><dt>Se precisar remarcar</dt><dd>Avise até a véspera. Não há cobrança.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p><strong>Clínica Horizonte</strong><br>Clínica, endereço e horários são fictícios. Um site real deve exibir o nome e a inscrição no CRO do responsável técnico. Esta página não faz diagnóstico.</p>
+  <p><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Código e documentação</a><br><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/docs/demos/CREDITOS.md">Créditos das fotos</a></p>
+</footer>
+</body>
+</html>

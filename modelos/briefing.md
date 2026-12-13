@@ -6,6 +6,8 @@ Copie este modelo para o projeto. Escolha uma [ficha de setor](../README.md#seto
 
 | Pergunta | Resposta |
 | --- | --- |
+| Que pergunta o cliente precisa responder para decidir? Escreva nas palavras dele. | |
+| Como a primeira tela responde a essa pergunta? | |
 | Qual é o negócio e onde atende? | |
 | Quem vai usar o site e em qual situação? | |
 | Qual tarefa essa pessoa quer concluir? | |

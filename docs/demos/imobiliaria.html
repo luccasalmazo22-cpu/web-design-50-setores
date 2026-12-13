@@ -1,2 +1,80 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Exemplo educacional de web design: Casa Norte."><title>Casa Norte | Web Design 50</title><link rel="stylesheet" href="../assets/style.css"><script src="../assets/app.js" defer></script></head><body><a class="skip" href="#main">Ir ao conteúdo</a><header><strong>WEB DESIGN / 50</strong><nav aria-label="Principal"><a href="../index.html">Início</a><a href="../demos/clinica.html">Clínica</a><a href="../demos/imobiliaria.html">Imóveis</a><a href="../demos/industria.html">Indústria</a></nav></header><main id="main"><section class="hero"><span class="eyebrow">Demo fictícia · Imobiliária</span><h1>Encontre seu próximo espaço.</h1><p>Explore imóveis fictícios e filtre por região e orçamento.</p></section><form data-filters class="panel"><label for="area">Região</label><select id="area"><option value="">Todas</option><option value="centro">Centro</option><option value="norte">Norte</option></select><label for="budget">Preço máximo</label><select id="budget"><option value="">Todos</option><option value="350000">R$ 350 mil</option><option value="600000">R$ 600 mil</option></select><button type="reset">Limpar filtros</button></form><p id="results" role="status" aria-live="polite"></p><section class="grid"><article class="panel" data-area="centro" data-price="320000"><h2>Apartamento Central</h2><p>2 quartos · R$ 320.000 · Fictício</p><a href="#visita">Simular visita</a></article><article class="panel" data-area="norte" data-price="580000"><h2>Casa Jardim</h2><p>3 quartos · R$ 580.000 · Fictício</p><a href="#visita">Simular visita</a></article><article class="panel" data-area="centro" data-price="720000"><h2>Loft Praça</h2><p>2 quartos · R$ 720.000 · Fictício</p><a href="#visita">Simular visita</a></article></section><div id="visita"><section class="panel"><h2>Agendar visita</h2><p>Simulação local. Não insira informações pessoais reais.</p><form data-demo><label for="property">Imóvel</label><select id="property" required><option value="">Selecione</option><option>Apartamento Central</option><option>Casa Jardim</option><option>Loft Praça</option></select><label for="period">Período</label><select id="period" required><option value="">Selecione</option><option>Manhã</option><option>Tarde</option></select><button type="submit">Simular solicitação</button><p role="status" aria-live="polite"></p></form></section></div></main><footer>Projeto educacional · Exemplos fictícios · <a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Repositório e documentação</a></footer></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Norte | Imóveis e posição do sol</title>
+<meta name="description" content="Demonstração fictícia de imobiliária: filtros, ficha do imóvel, simulação do sol e agendamento de visita.">
+<link rel="stylesheet" href="imobiliaria/estilo.css">
+<script src="imobiliaria/app.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#main">Ir ao conteúdo</a>
+<p class="aviso">Imobiliária fictícia, criada como exemplo. <a href="../index.html">Ver outras demonstrações</a></p>
+
+<header class="topo">
+  <a class="marca" href="#main" aria-label="Casa Norte, início">
+    <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path class="m-casa" d="M4 38V18L20 5l16 13v20z"/><circle class="m-sol" cx="20" cy="24" r="7"/></svg>
+    Casa Norte
+  </a>
+  <nav aria-label="Principal">
+    <a href="#imoveis">Imóveis</a>
+    <a href="#sol">Sol e fachada</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <div id="vista-lista">
+    <section class="abertura">
+      <div class="abertura-texto">
+        <h1>Saiba onde bate sol antes de visitar</h1>
+        <p>Cada imóvel mostra para que lado a sala está virada, a que horas o sol entra e quanto custa morar ali por mês.</p>
+        <form id="filtros" class="filtros">
+          <div><label for="bairro">Bairro</label>
+            <select id="bairro" name="bairro"><option value="">Todos</option><option value="centro">Centro</option><option value="jardim">Jardim Norte</option><option value="porto">Vila do Porto</option><option value="alto">Alto da Serra</option></select></div>
+          <div><label for="ate">Preço até</label>
+            <select id="ate" name="ate"><option value="">Sem limite</option><option value="300000">R$ 300 mil</option><option value="450000">R$ 450 mil</option><option value="600000">R$ 600 mil</option><option value="800000">R$ 800 mil</option></select></div>
+          <div><label for="quartos">Quartos</label>
+            <select id="quartos" name="quartos"><option value="">Qualquer</option><option value="2">2 ou mais</option><option value="3">3 ou mais</option><option value="4">4 ou mais</option></select></div>
+          <div><label for="luz">Sol na sala</label>
+            <select id="luz" name="luz"><option value="">Qualquer</option><option value="L">De manhã</option><option value="O">À tarde</option><option value="N">O dia todo no inverno</option></select></div>
+          <button type="submit" id="ver">Ver imóveis</button>
+        </form>
+      </div>
+      <img class="abertura-foto" src="imobiliaria/fotos/sobrado-1440.webp" srcset="imobiliaria/fotos/sobrado-720.webp 720w, imobiliaria/fotos/sobrado-1440.webp 1440w" sizes="(max-width: 860px) 100vw, 50vw" width="1440" height="1439" alt="Fachada de sobrado cor-de-rosa com porta vermelha, janelas com grade e plantas na calçada" fetchpriority="high">
+    </section>
+
+    <section id="imoveis" class="faixa" aria-labelledby="titulo-lista">
+      <div class="lista-topo">
+        <div>
+          <h2 id="titulo-lista" tabindex="-1">Imóveis à venda</h2>
+          <p id="contagem" role="status"></p>
+        </div>
+        <button type="button" id="limpar" class="secundario" hidden>Limpar filtros</button>
+        <div class="ordem"><label for="ordem">Ordenar por</label>
+          <select id="ordem" name="ordem"><option value="">Menor preço</option><option value="mensal">Menor custo mensal</option><option value="area">Maior área</option></select></div>
+      </div>
+      <ul id="cartoes" class="cartoes"></ul>
+      <div id="vazio" class="vazio" hidden></div>
+      <noscript><p>Esta demonstração precisa de JavaScript para listar os imóveis.</p></noscript>
+    </section>
+
+    <section id="sol" class="faixa ceu" aria-labelledby="titulo-sol">
+      <div class="sol-texto">
+        <h2 id="titulo-sol">Sala virada para o norte tem sol no inverno e sombra no verão</h2>
+        <p>No Sul e no Sudeste do Brasil, o sol de inverno passa baixo, do lado norte. No verão ele passa quase a pino e entra pouco por essa janela.</p>
+      </div>
+      <div id="barras" class="barras"></div>
+      <p class="nota">Horas em que o sol alcança pelo menos 1,2 m do piso, por uma janela de 2,1 m de altura, nos solstícios. Cálculo geométrico para a latitude 25° Sul. Não considera prédios, árvores ou beirais.</p>
+    </section>
+  </div>
+
+  <article id="vista-ficha" hidden></article>
+</main>
+
+<footer class="rodape">
+  <p><strong>Casa Norte</strong><br>Empresa, imóveis, bairros e preços são fictícios. Um site real deve exibir o registro no CRECI.</p>
+  <p><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Código e documentação</a><br><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/docs/demos/CREDITOS.md">Créditos das fotos</a></p>
+</footer>
+</body>
+</html>

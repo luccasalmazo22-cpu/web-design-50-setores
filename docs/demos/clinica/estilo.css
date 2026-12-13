@@ -1,0 +1,150 @@
+/* Clínica Horizonte: água de enxágue, gengiva e dente. O arco da marca é o mesmo da arcada. */
+@font-face {
+  font-family: Rubik;
+  src: url("fonte/rubik.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --agua: #86e0d8;
+  --tinta: #07333d;
+  --suave: #3c6069;
+  --gengiva: #f58d92;
+  --gengiva-fundo: #dd626b;
+  --rosa: #ffe2df;
+  --branco: #fff;
+  --margem: max(5vw, 20px);
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--branco); color: var(--tinta); font: 17px/1.55 Rubik, "Trebuchet MS", system-ui, sans-serif; overflow-x: clip; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, p { margin: 0; text-wrap: pretty; }
+h1, h2 { font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+h1 { font-size: clamp(2.1rem, 4.4vw, 3.6rem); }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); }
+h3 { font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+a { color: inherit; text-underline-offset: 4px; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+h2:focus, main:focus { outline: none; }
+.nota { color: var(--suave); font-size: .92rem; }
+
+button { min-height: 50px; padding: 10px 26px; border: 0; border-radius: 25px; background: var(--tinta); color: var(--branco); font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { background: #0f5160; }
+label, legend { padding: 0; font-weight: 600; }
+select { width: 100%; min-height: 50px; padding: 8px 16px; border: 2px solid var(--tinta); border-radius: 25px; background: var(--branco); color: var(--tinta); font: inherit; }
+fieldset { margin: 0; padding: 0; border: 0; }
+
+.pular { position: absolute; left: -9999px; }
+.pular:focus { left: 12px; top: 12px; z-index: 2; padding: 12px; background: var(--branco); }
+.aviso { padding: 8px var(--margem); background: var(--tinta); color: var(--branco); font-size: .9rem; }
+.aviso :focus-visible, .clinica :focus-visible, .rodape :focus-visible { outline-color: var(--agua); }
+.topo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; margin-bottom: -1px; padding: 14px var(--margem); background: var(--agua); }
+.marca { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 1.35rem; font-weight: 700; text-decoration: none; }
+.marca svg { color: var(--branco); }
+.topo nav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.topo nav a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 500; text-decoration: none; }
+.topo nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+/* Abertura */
+.abertura { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 24px clamp(28px, 5vw, 88px); padding: clamp(16px, 2vw, 28px) var(--margem) clamp(36px, 4vw, 60px); background: var(--agua); }
+.abertura-texto { display: grid; gap: 20px; max-width: 660px; }
+.abertura-texto > p:not(.nota) { max-width: 48ch; font-size: 1.15rem; }
+.abertura .nota { color: var(--tinta); }
+.boca { display: grid; gap: 6px; width: 100%; max-width: 540px; margin-inline: auto; }
+#arcada { width: 100%; height: auto; touch-action: manipulation; }
+
+/* Opções em botão */
+.opcoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.opcoes label { position: relative; }
+.opcoes input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opcoes span { display: grid; place-content: center; min-width: 72px; min-height: 48px; padding: 6px 20px; border: 2px solid var(--tinta); border-radius: 24px; background: var(--branco); font-weight: 500; line-height: 1.15; text-align: center; }
+.opcoes small { font-size: .8rem; font-weight: 400; }
+.opcoes input:hover:enabled + span { background: #dff6f3; }
+.opcoes input:checked + span { background: var(--tinta); color: var(--branco); }
+.opcoes input:focus-visible + span { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.opcoes input:disabled + span { border-style: dashed; border-color: #9c8f90; background: transparent; color: #6b5f61; }
+.opcoes input:disabled { cursor: not-allowed; }
+
+/* Arcada */
+.gengiva-fundo, .gengiva { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.gengiva-fundo { stroke: var(--gengiva-fundo); stroke-width: 88; }
+.gengiva { stroke: var(--gengiva); stroke-width: 74; }
+.dente { cursor: pointer; }
+.base { fill: #b9d6da; }
+.coroa { fill: var(--branco); }
+.sulco { fill: none; stroke: #b9d6da; stroke-width: 3; stroke-linecap: round; }
+.dente:hover .coroa { fill: #d6f5f1; }
+.destaque .coroa { stroke: var(--tinta); stroke-width: 4; }
+.marcado .coroa { fill: var(--tinta); }
+.marcado .sulco { stroke: var(--agua); }
+.marcado .base { fill: #021a20; }
+.fio { fill: none; stroke: var(--tinta); stroke-width: 3; pointer-events: none; }
+.suporte { fill: var(--agua); stroke: var(--tinta); stroke-width: 2.5; pointer-events: none; }
+#arcada text { fill: var(--tinta); font: 400 19px Rubik, sans-serif; text-anchor: middle; }
+#arcada .rotulo { font-size: 30px; font-weight: 700; }
+#arcada .lado { font-size: 18px; font-weight: 500; text-anchor: start; }
+#arcada .fim { text-anchor: end; }
+
+/* Roteiro da consulta */
+.faixa { width: 100%; max-width: calc(1240px + 2 * var(--margem)); margin-inline: auto; padding: clamp(40px, 5vw, 76px) var(--margem); }
+#consulta { display: grid; grid-template-columns: 1fr 1fr; gap: 26px clamp(28px, 5vw, 80px); }
+#consulta > h2, .resumo, .etapas { grid-column: 1 / -1; }
+.resumo { max-width: 60ch; font-size: 1.25rem; line-height: 1.45; }
+.etapas { display: flex; gap: 6px; margin: 8px 0 10px; padding: 0; list-style: none; }
+.etapas li { display: grid; align-content: start; gap: 10px; flex: var(--min) 1 0; min-width: 132px; }
+.etapas b { padding: 12px 14px; background: var(--agua); font-weight: 600; }
+.etapas li:first-child b { border-radius: 24px 0 0 24px; }
+.etapas li:last-child b { border-radius: 0 24px 24px 0; }
+.etapas span { padding-right: 10px; line-height: 1.4; }
+.urgencia { padding: 22px 26px; border-radius: 20px; background: var(--rosa); }
+.urgencia h3 { color: #8e1823; }
+.levar ul { display: grid; gap: 4px; margin: 8px 0 0; padding-left: 1.2em; }
+.levar { padding-block: 22px; }
+
+/* Agenda */
+.agenda { background: var(--rosa); }
+.agenda .faixa { display: grid; grid-template-columns: 5fr 7fr; gap: 28px clamp(28px, 5vw, 80px); }
+.agenda .faixa > div { display: grid; align-content: start; gap: 14px; }
+.agenda form { display: grid; justify-items: start; gap: 22px; }
+.erro:empty { display: none; }
+.erro { padding: 10px 16px; border-radius: 12px; background: var(--branco); color: #8e1823; font-weight: 600; }
+.confirmado { grid-column: 1 / -1; }
+.confirmado p { max-width: 64ch; }
+.confirmado button { justify-self: start; }
+
+/* Clínica */
+.clinica { display: grid; grid-template-columns: 1.2fr 1fr; background: var(--tinta); color: var(--branco); }
+.clinica img { width: 100%; height: 100%; min-height: 420px; max-height: 620px; object-fit: cover; }
+.clinica > div { align-self: center; padding: clamp(32px, 5vw, 72px) var(--margem) clamp(32px, 5vw, 72px) clamp(24px, 5vw, 72px); }
+dl { display: grid; gap: 16px; margin: 24px 0 0; }
+dt { color: var(--agua); font-weight: 500; }
+dd { margin: 0; }
+
+.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 48px; padding: 36px var(--margem); background: var(--tinta); color: var(--branco); border-top: 1px solid #2c5560; }
+.rodape p { max-width: 62ch; }
+.rodape a { display: inline-block; padding: 4px 0; }
+
+@media (max-width: 860px) {
+  .abertura, #consulta, .agenda .faixa, .clinica { grid-template-columns: 1fr; }
+  .etapas { display: grid; gap: 4px; }
+  .etapas li { grid-template-columns: 84px 1fr; align-items: center; gap: 14px; min-height: calc(var(--min) * 4px + 28px); }
+  .etapas b { display: grid; align-content: center; height: 100%; }
+  .etapas li:first-child b { border-radius: 20px 20px 0 0; }
+  .etapas li:last-child b { border-radius: 0 0 20px 20px; }
+  .clinica img { min-height: 0; height: 60vw; }
+  .clinica > div { padding: 32px var(--margem); }
+}
+@media (max-width: 480px) {
+  .opcoes { gap: 8px; }
+  .opcoes span { padding-inline: 15px; }
+  #motivos span { font-size: .97rem; }
+  #arcada text, #arcada .lado { font-size: 25px; } /* o desenho encolhe, a letra não pode */
+  #arcada .rotulo { font-size: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
