@@ -8,6 +8,8 @@ Copie esta lista para o projeto. Marque cada item depois do teste e registre as 
 
 ## Conteúdo e percurso
 
+- [ ] A primeira tela responde à pergunta registrada no briefing.
+- [ ] Trocando o nome da empresa, a página não serviria a outro setor.
 - [ ] A página inicial apresenta a oferta, o público e a região atendida.
 - [ ] A ação definida no [briefing](briefing.md) funciona da entrada à confirmação.
 - [ ] O cliente aprovou os textos e autorizou o uso das imagens.

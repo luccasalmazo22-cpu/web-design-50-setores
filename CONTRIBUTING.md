@@ -5,9 +5,10 @@ Obrigado por contribuir. Use issues para propor uma mudança pequena, indique se
 1. Discuta mudanças relevantes em uma issue.
 2. Crie uma branch e preserve os PDFs originais.
 3. Cite fontes, separe fatos de hipóteses e identifique conteúdo fictício.
-4. Execute `python -m unittest discover -s tests -v`.
-5. Revise o resultado no celular e com teclado; documente testes executados e limitações.
-6. Abra um pull request com resumo, motivação, evidências e próximos passos.
+4. Ao mudar a pergunta de uma ficha, atualize também o README e `docs/index.html`. Os testes acusam diferença.
+5. Execute `python -m unittest discover -s tests -v` e `node --test tests/regras.test.mjs`.
+6. Revise o resultado no celular e com teclado; documente testes executados e limitações.
+7. Abra um pull request com resumo, motivação, evidências e próximos passos.
 
 Não envie imagens sem autorização, depoimentos inventados, segredos ou alegações de conformidade não demonstradas. A licença ainda está em revisão; não presuma direitos de redistribuição.
 

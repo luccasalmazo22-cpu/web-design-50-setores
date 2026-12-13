@@ -1,2 +1,113 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Exemplo educacional de web design: Biblioteca de web design."><title>Biblioteca de web design | Web Design 50</title><link rel="stylesheet" href="assets/style.css"><script src="assets/app.js" defer></script></head><body><a class="skip" href="#main">Ir ao conteúdo</a><header><strong>WEB DESIGN / 50</strong><nav aria-label="Principal"><a href="index.html">Início</a><a href="demos/clinica.html">Clínica</a><a href="demos/imobiliaria.html">Imóveis</a><a href="demos/industria.html">Indústria</a></nav></header><main id="main"><section class="hero"><span class="eyebrow">Biblioteca aberta para consulta · Projeto em evolução</span><h1>Design que resolve problemas reais.</h1><p>Conhecimento estruturado para desenvolver sites comerciais, com métodos, pesquisa e exemplos de interfaces.</p><a class="button" href="#demos">Explorar demonstrações</a></section><section class="grid" aria-label="Escopo"><article class="panel"><span class="number">50</span><p>Setores documentados</p></article><article class="panel"><span class="number">500</span><p>Buscas visuais direcionadas</p></article><article class="panel"><span class="number">3</span><p>Demonstrações interativas</p></article></section><h2 id="demos">Aprenda com exemplos</h2><section class="grid"><article class="panel"><h3>Clínica Horizonte</h3><p>Serviços e agendamento simulado.</p><a href="demos/clinica.html">Explorar clínica</a></article><article class="panel"><h3>Casa Norte</h3><p>Catálogo com filtros e estado vazio.</p><a href="demos/imobiliaria.html">Explorar imóveis</a></article><article class="panel"><h3>Atlas Industrial</h3><p>Capacidade técnica e cotação.</p><a href="demos/industria.html">Explorar indústria</a></article></section><h2>Participe do projeto</h2><p>Consulte as fichas setoriais, a skill para IA e o roadmap. Os dados acima descrevem o acervo, não a adoção.</p><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Ver projeto no GitHub</a></main><footer>Projeto educacional · Exemplos fictícios · <a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Repositório e documentação</a></footer></body></html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web design para 50 setores</title>
+<meta name="description" content="A pergunta que decide a venda em 50 setores e três sites de exemplo construídos a partir dela: imobiliária, clínica odontológica e usinagem.">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#main">Ir ao conteúdo</a>
+<header class="topo">
+  <a class="marca" href="#main">Web design para 50 setores</a>
+  <nav aria-label="Principal"><a href="#perguntas">As 50 perguntas</a><a href="#usar">Como usar</a><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">GitHub</a></nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="abertura">
+    <h1>Que pergunta o seu site responde?</h1>
+    <p>Quem visita um site quer tirar uma dúvida antes de ligar. Reunimos a dúvida de 50 setores e construímos três sites completos a partir dela.</p>
+  </section>
+
+  <section class="paineis" aria-label="Demonstrações">
+    <a class="painel casa" href="demos/imobiliaria.html">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 214h400v86H0z" fill="#7d1522"/><path d="M132 214h120l72 86H182z" fill="#ffc72e"/><path d="M122 30h140v160H122z" fill="#bfe3f2" stroke="#fff" stroke-width="12"/><path d="M192 30v160M122 110h140" stroke="#fff" stroke-width="8"/></svg>
+      <h2>Bate sol na sala?</h2><p>Imobiliária com filtros que não se perdem e o sol de cada imóvel, hora a hora.</p><span class="abrir">Abrir Casa Norte</span>
+    </a>
+    <a class="painel dente" href="demos/clinica.html">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none"><path d="M62 290C62 150 110 58 200 58s138 92 138 232" stroke="#dd626b" stroke-width="84"/><path d="M62 290C62 150 110 58 200 58s138 92 138 232" stroke="#f58d92" stroke-width="70"/><path d="M62 290C62 150 110 58 200 58s138 92 138 232" stroke="#fff" stroke-width="46" stroke-dasharray="41 4"/><path d="M62 290C62 150 110 58 200 58s138 92 138 232" stroke="#07333d" stroke-width="46" stroke-dasharray="0 450 41 999"/></g></svg>
+      <h2>Dói aqui. E agora?</h2><p>Clínica em que você marca o dente e vê como será a consulta, minuto a minuto.</p><span class="abrir">Abrir Clínica Horizonte</span>
+    </a>
+    <a class="painel peca" href="demos/industria.html">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 0h400v300H0z" fill="#fff"/><g fill="none" stroke="#16150f"><path d="M78 128h236l8 8v88l-8 8H78l-8-8v-88z" fill="#ffd21f" stroke-width="5"/><path d="M78 128v104M314 128v104M70 118V62M322 118V62M70 72h252M58 128H24M58 232H24M34 128v104" stroke-width="2"/><path d="M50 180h292" stroke-width="2" stroke-dasharray="26 6 5 6"/></g><path d="M70 72l16-6v12zM322 72l-16-6v12zM34 128l-6 16h12zM34 232l-6-16h12z" fill="#16150f"/></svg>
+      <h2>Cabe na máquina?</h2><p>Usinagem que desenha a peça, calcula o peso e responde máquina por máquina.</p><span class="abrir">Abrir Atlas Usinagem</span>
+    </a>
+  </section>
+
+  <section id="perguntas" class="faixa perguntas" aria-labelledby="titulo-perguntas">
+    <div class="cabeca">
+      <div><h2 id="titulo-perguntas">As 50 perguntas</h2><p>São hipóteses de trabalho. Confirme com os seus clientes antes de construir.</p></div>
+      <div class="busca"><label for="filtro">Filtrar por setor ou palavra</label><input id="filtro" type="search" autocomplete="off"><p id="contagem" role="status"></p></div>
+    </div>
+    <ol id="lista">
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#01-clínicas-odontológicas"><span class="pergunta">O que vai acontecer na minha primeira consulta?</span> <span class="setor">Clínicas odontológicas</span></a><a class="demo" href="demos/clinica.html" aria-label="Ver exemplo de clínicas odontológicas">Ver exemplo</a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#02-imobiliárias"><span class="pergunta">Esse imóvel serve para a minha rotina?</span> <span class="setor">Imobiliárias</span></a><a class="demo" href="demos/imobiliaria.html" aria-label="Ver exemplo de imobiliárias">Ver exemplo</a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#03-clínicas-médicas-particulares"><span class="pergunta">Esse médico atende o meu caso e o meu convênio?</span> <span class="setor">Clínicas médicas particulares</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#04-empresas-de-energia-solar"><span class="pergunta">Quanto da minha conta de luz isso cobre?</span> <span class="setor">Empresas de energia solar</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#05-construtoras"><span class="pergunta">Em que ponto está a obra e o que recebo na entrega?</span> <span class="setor">Construtoras</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#06-clínicas-de-estética"><span class="pergunta">Esse procedimento é para mim e quem faz?</span> <span class="setor">Clínicas de estética</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#07-empresas-de-reformas-e-interiores"><span class="pergunta">Quanto tempo minha casa fica em obra e em que ordem?</span> <span class="setor">Empresas de reformas e interiores</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#08-escritórios-de-arquitetura"><span class="pergunta">Esse escritório já resolveu um problema como o meu?</span> <span class="setor">Escritórios de arquitetura</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#09-hotéis-e-pousadas"><span class="pergunta">Quanto custa nas minhas datas, com tudo incluído?</span> <span class="setor">Hotéis e pousadas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#10-escritórios-de-advocacia"><span class="pergunta">Meu caso é com vocês e o que preciso reunir?</span> <span class="setor">Escritórios de advocacia</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#11-lojas-de-móveis-planejados"><span class="pergunta">Cabe no meu espaço e quanto custa, mais ou menos?</span> <span class="setor">Lojas de móveis planejados</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#12-empresas-de-climatização-e-ar-condicionado"><span class="pergunta">Qual aparelho serve para o meu quarto?</span> <span class="setor">Empresas de climatização e ar-condicionado</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#13-revendedoras-de-veículos"><span class="pergunta">Esse carro está inteiro e cabe no meu bolso?</span> <span class="setor">Revendedoras de veículos</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#14-empresas-de-segurança-eletrônica"><span class="pergunta">Quais pontos da minha casa ficam descobertos?</span> <span class="setor">Empresas de segurança eletrônica</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#15-escritórios-de-contabilidade"><span class="pergunta">Quanto vou pagar por mês e o que está incluído?</span> <span class="setor">Escritórios de contabilidade</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#16-clínicas-veterinárias"><span class="pergunta">Isso é urgente? Vocês atendem agora?</span> <span class="setor">Clínicas veterinárias</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#17-empresas-de-dedetização"><span class="pergunta">Que bicho é esse e o produto é seguro aqui em casa?</span> <span class="setor">Empresas de dedetização</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#18-transportadoras-e-empresas-de-logística"><span class="pergunta">Vocês levam minha carga nesse trecho e em quantos dias?</span> <span class="setor">Transportadoras e empresas de logística</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#19-empresas-de-instalação-de-piscinas"><span class="pergunta">Cabe no meu quintal e quanto custa manter?</span> <span class="setor">Empresas de instalação de piscinas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#20-oficinas-mecânicas"><span class="pergunta">Que barulho é esse e quanto custa descobrir?</span> <span class="setor">Oficinas mecânicas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#21-escolas-particulares"><span class="pergunta">Como é um dia do meu filho aí?</span> <span class="setor">Escolas particulares</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#22-clínicas-de-fisioterapia"><span class="pergunta">O que acontece na avaliação e nas primeiras sessões?</span> <span class="setor">Clínicas de fisioterapia</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#23-empresas-de-automação-industrial"><span class="pergunta">Conversa com as máquinas que eu já tenho?</span> <span class="setor">Empresas de automação industrial</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#24-corretoras-de-seguros"><span class="pergunta">O que esse seguro não cobre?</span> <span class="setor">Corretoras de seguros</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#25-empresas-de-usinagem-industrial"><span class="pergunta">Minha peça cabe na máquina de vocês?</span> <span class="setor">Empresas de usinagem industrial</span></a><a class="demo" href="demos/industria.html" aria-label="Ver exemplo de empresas de usinagem industrial">Ver exemplo</a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#26-empresas-de-mudanças"><span class="pergunta">Qual caminhão preciso e o que vocês embalam?</span> <span class="setor">Empresas de mudanças</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#27-empresas-de-limpeza-profissional"><span class="pergunta">O que está incluído na visita?</span> <span class="setor">Empresas de limpeza profissional</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#28-marmorarias"><span class="pergunta">Essa pedra mancha? Aguenta panela quente?</span> <span class="setor">Marmorarias</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#29-serralherias-e-metalúrgicas"><span class="pergunta">Vocês fabricam nessa medida e instalam?</span> <span class="setor">Serralherias e metalúrgicas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#30-eletricistas-e-empresas-elétricas"><span class="pergunta">É perigoso? O que faço até vocês chegarem?</span> <span class="setor">Eletricistas e empresas elétricas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#31-empresas-de-locação-de-equipamentos"><span class="pergunta">Qual equipamento dá conta do serviço e está livre na data?</span> <span class="setor">Empresas de locação de equipamentos</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#32-empresas-de-impermeabilização"><span class="pergunta">De onde vem essa infiltração?</span> <span class="setor">Empresas de impermeabilização</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#33-vidraçarias"><span class="pergunta">Que vidro vai aí e com que espessura?</span> <span class="setor">Vidraçarias</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#34-escolas-de-idiomas"><span class="pergunta">Qual é o meu nível e quando consigo conversar?</span> <span class="setor">Escolas de idiomas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#35-empresas-de-tecnologia-e-suporte-de-ti"><span class="pergunta">Quando o sistema parar, quem atende e em quanto tempo?</span> <span class="setor">Empresas de tecnologia e suporte de TI</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#36-distribuidoras-e-atacadistas"><span class="pergunta">Qual é o pedido mínimo e quando chega?</span> <span class="setor">Distribuidoras e atacadistas</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#37-fabricantes-de-máquinas-industriais"><span class="pergunta">Quanto produz e o que preciso ter no galpão?</span> <span class="setor">Fabricantes de máquinas industriais</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#38-academias-e-centros-esportivos"><span class="pergunta">Cabe na minha rotina e como eu cancelo?</span> <span class="setor">Academias e centros esportivos</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#39-restaurantes-e-pizzarias"><span class="pergunta">O que tem hoje, quanto custa e está aberto?</span> <span class="setor">Restaurantes e pizzarias</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#40-salões-de-festas-e-espaços-para-eventos"><span class="pergunta">Minha festa cabe aí nessa data?</span> <span class="setor">Salões de festas e espaços para eventos</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#41-fotógrafos-e-produtoras-audiovisuais"><span class="pergunta">Como ficam as fotos de um trabalho inteiro?</span> <span class="setor">Fotógrafos e produtoras audiovisuais</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#42-empresas-de-jardinagem-e-paisagismo"><span class="pergunta">Vai sobreviver ao sol daqui e dar quanto trabalho?</span> <span class="setor">Empresas de jardinagem e paisagismo</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#43-lojas-de-materiais-de-construção"><span class="pergunta">Quanto eu compro para essa parede?</span> <span class="setor">Lojas de materiais de construção</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#44-agências-de-turismo"><span class="pergunta">O que está incluído e o que eu pago lá?</span> <span class="setor">Agências de turismo</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#45-fabricantes-de-embalagens"><span class="pergunta">Protege meu produto e qual é o lote mínimo?</span> <span class="setor">Fabricantes de embalagens</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#46-empresas-de-comunicação-visual"><span class="pergunta">Dá para ler de longe e quanto dura no sol?</span> <span class="setor">Empresas de comunicação visual</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#47-lojas-de-autopeças"><span class="pergunta">Essa peça serve no meu carro?</span> <span class="setor">Lojas de autopeças</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#48-pet-shops"><span class="pergunta">Tem horário hoje para o porte do meu bicho?</span> <span class="setor">Pet shops</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#49-salões-de-beleza-e-barbearias"><span class="pergunta">Quanto custa no meu cabelo e quem faz?</span> <span class="setor">Salões de beleza e barbearias</span></a></li>
+      <li><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/guias/setores.md#50-lojas-de-roupas-e-acessórios"><span class="pergunta">Vai servir em mim?</span> <span class="setor">Lojas de roupas e acessórios</span></a></li>
+    </ol>
+    <div id="vazio" hidden><p>Nenhuma pergunta com essa palavra.</p><button type="button" id="limpar">Mostrar as 50</button></div>
+  </section>
+
+  <section id="usar" class="usar" aria-labelledby="titulo-usar">
+    <div class="faixa">
+      <h2 id="titulo-usar">Como usar no seu projeto</h2>
+      <ol>
+        <li><h3>Escolha a ficha</h3><p>Ela traz a pergunta, o que responde na tela e o erro comum do setor. Três setores têm <a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/tree/main/guias">guia completo</a>.</p></li>
+        <li><h3>Entregue a skill à sua IA</h3><p>O arquivo <a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/skills/web-design-pro/SKILL.md">SKILL.md</a> conduz briefing, interface e revisão, com valores de partida.</p></li>
+        <li><h3>Teste antes de publicar</h3><p>Use a <a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores/blob/main/modelos/checklist.md">checklist</a> e observe de três a cinco pessoas tentando usar o site.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape"><p>Projeto educacional em desenvolvimento. As três empresas são fictícias.</p><p><a href="https://github.com/luccasalmazo22-cpu/web-design-50-setores">Repositório e documentação</a></p></footer>
+</body>
+</html>

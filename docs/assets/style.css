@@ -1,1 +1,78 @@
-:root{color-scheme:light;--ink:#142d36;--muted:#45606a;--accent:#146652;--paper:#f6f8f5;--line:#cbd8d3;font-family:system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);line-height:1.6}header,main,footer{max-width:1100px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}nav{display:flex;gap:18px;flex-wrap:wrap}a{color:var(--accent);text-underline-offset:4px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9c4d00;outline-offset:4px}.hero{padding:clamp(24px,6vw,70px);background:#e0efe8;border-radius:22px;margin-bottom:32px}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.06;max-width:18ch;letter-spacing:-.04em;margin:14px 0}h2{line-height:1.2}p{max-width:68ch}.eyebrow{font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:24px}.number{font-size:2.4rem;font-weight:700;color:var(--accent)}button,.button{display:inline-block;background:var(--accent);color:white;padding:12px 20px;border:0;border-radius:8px;font:inherit;font-weight:650;text-decoration:none;cursor:pointer;min-height:44px}label{display:block;font-weight:600;margin-top:12px}input,select{font:inherit;width:100%;padding:10px;border:1px solid #758d87;border-radius:6px;background:white;color:var(--ink)}form button{margin-top:16px}footer{border-top:1px solid var(--line);font-size:.9rem}small,.muted{color:var(--muted)}[hidden]{display:none!important}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:white;padding:12px;z-index:2}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* Página inicial: papel e tinta. A cor fica com as três demonstrações. */
+@font-face { font-family: Atkinson; src: url("fonte/atkinson.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Gabarito; src: url("../demos/imobiliaria/fonte/gabarito.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Rubik; src: url("../demos/clinica/fonte/rubik.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: Barlow; src: url("../demos/industria/fonte/barlow-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root { color-scheme: light; --tinta: #17161a; --suave: #5a5860; --linha: #cfcdd3; --margem: max(4vw, 20px); }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--tinta); font: 18px/1.5 Atkinson, Verdana, system-ui, sans-serif; overflow-x: clip; }
+h1, h2, h3, p { margin: 0; text-wrap: pretty; }
+h1, h2 { line-height: 1.04; letter-spacing: -.025em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 5.6vw, 5rem); font-weight: 700; }
+h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); }
+a { color: inherit; text-underline-offset: 4px; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
+main:focus { outline: none; }
+.pular { position: absolute; left: -9999px; }
+.pular:focus { left: 12px; top: 12px; z-index: 2; padding: 12px; background: #fff; }
+
+.topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 28px; padding: 12px var(--margem); }
+.topo a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.topo nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.topo nav a:hover { text-decoration: underline; }
+.marca { font-weight: 700; }
+.abertura { display: grid; grid-template-columns: 7fr 5fr; align-items: end; gap: 18px clamp(24px, 5vw, 80px); padding: clamp(14px, 2vw, 28px) var(--margem) clamp(28px, 3vw, 44px); }
+.abertura p { max-width: 46ch; font-size: 1.15rem; }
+
+/* Cada painel usa a cor, a letra e o desenho do próprio site */
+.paineis { display: grid; grid-template-columns: repeat(3, 1fr); }
+.painel { display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; padding: 0 clamp(18px, 2.4vw, 36px) 28px; text-decoration: none; }
+.painel svg { display: block; justify-self: center; width: calc(100% + 2 * clamp(18px, 2.4vw, 36px)); max-width: none; height: clamp(220px, 23vw, 340px); margin-bottom: 18px; }
+.painel h2 { font-size: clamp(2rem, 3.1vw, 3rem); }
+.painel p { max-width: 36ch; }
+.abrir { justify-self: start; margin-top: 8px; padding: 11px 20px; color: #fff; font-weight: 600; }
+.painel:hover .abrir { text-decoration: underline; text-underline-offset: 4px; }
+.painel:focus-visible { outline-offset: -6px; outline-width: 4px; }
+.casa { background: #f3a78f; color: #3a0a12; font-family: Gabarito, sans-serif; }
+.casa .abrir { background: #7d1522; }
+.dente { background: #86e0d8; color: #07333d; font-family: Rubik, sans-serif; }
+.dente .abrir { background: #07333d; border-radius: 24px; }
+.peca { background: #ffd21f; color: #16150f; }
+.peca h2, .peca .abrir { font-family: Barlow, sans-serif; font-weight: 700; }
+.peca .abrir { background: #16150f; }
+
+/* Perguntas */
+.faixa { width: 100%; max-width: calc(1280px + 2 * var(--margem)); margin-inline: auto; padding: clamp(44px, 6vw, 92px) var(--margem); }
+.cabeca { display: grid; grid-template-columns: 7fr 5fr; align-items: end; gap: 20px clamp(24px, 5vw, 80px); margin-bottom: 28px; }
+.cabeca p { margin-top: 8px; color: var(--suave); }
+label { display: block; margin-bottom: 6px; font-weight: 700; }
+input { width: 100%; min-height: 50px; padding: 8px 14px; border: 2px solid var(--tinta); border-radius: 0; background: #fff; color: var(--tinta); font: inherit; }
+#contagem { min-height: 1.5em; }
+#lista { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--tinta); }
+#lista li { display: grid; grid-template-columns: 1fr 140px; align-items: center; gap: 0 24px; border-bottom: 1px solid var(--linha); }
+#lista li > a:first-child { display: grid; grid-template-columns: 7fr 4fr; align-items: baseline; gap: 2px clamp(16px, 3vw, 48px); padding: 13px 0; text-decoration: none; }
+#lista li > a:first-child:hover .pergunta { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.pergunta { font-size: clamp(1.15rem, 1.7vw, 1.45rem); font-weight: 600; line-height: 1.25; }
+.setor { color: var(--suave); }
+.demo { justify-self: end; white-space: nowrap; padding: 9px 14px; background: var(--tinta); color: #fff; font-weight: 600; text-decoration: none; }
+.demo:hover { text-decoration: underline; }
+#vazio { padding: 28px 0; }
+button { min-height: 48px; margin-top: 12px; padding: 8px 22px; border: 0; background: var(--tinta); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+
+.usar { background: #eceaf0; }
+.usar ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px clamp(24px, 4vw, 64px); margin: 30px 0 0; padding: 0; list-style: none; }
+.usar h3 { margin-bottom: 8px; font-size: 1.35rem; line-height: 1.2; }
+.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 40px; padding: 28px var(--margem); }
+.rodape a { display: inline-block; padding: 4px 0; }
+
+@media (max-width: 860px) {
+  .abertura, .paineis, .cabeca, .usar ol { grid-template-columns: 1fr; }
+  .painel svg { height: auto; }
+  #lista li { grid-template-columns: 1fr; }
+  #lista li > a:first-child { grid-template-columns: 1fr; }
+  .demo { justify-self: start; margin-bottom: 14px; }
+  #contagem:empty { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

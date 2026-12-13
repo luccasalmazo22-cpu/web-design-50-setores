@@ -1,27 +1,24 @@
 "use strict";
-document.querySelectorAll("form[data-demo]").forEach(form=>{
- form.addEventListener("submit",event=>{
-  event.preventDefault();
-  if(!form.reportValidity())return;
-  const status=form.querySelector("[role=status]");
-  status.textContent="Simulação concluída. Nenhuma informação foi enviada.";
-  form.reset();
- });
-});
-const filters=document.querySelector("[data-filters]");
-if(filters){
- const area=filters.querySelector("#area");
- const budget=filters.querySelector("#budget");
- const cards=[...document.querySelectorAll("[data-price]")];
- const update=()=>{
-  let count=0;
-  for(const card of cards){
-   card.hidden=!( (!area.value||card.dataset.area===area.value)&&(!budget.value||Number(card.dataset.price)<=Number(budget.value)) );
-   if(!card.hidden)count++;
-  }
-  document.querySelector("#results").textContent=count?count+" imóveis encontrados.":"Nenhum imóvel corresponde aos filtros.";
- };
- filters.addEventListener("change",update);
- filters.addEventListener("reset",()=>setTimeout(update,0));
- update();
+
+/* Filtro das 50 perguntas. Sem JavaScript, a lista aparece inteira. */
+const filtro = document.querySelector("#filtro");
+const itens = [...document.querySelectorAll("#lista li")];
+const simples = (texto) => texto.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const textos = itens.map((li) => simples(li.textContent));
+
+function filtrar() {
+  const palavras = simples(filtro.value).split(/\s+/).filter(Boolean);
+  let total = 0;
+  itens.forEach((li, i) => {
+    li.hidden = !palavras.every((p) => textos[i].includes(p));
+    if (!li.hidden) total++;
+  });
+  document.querySelector("#vazio").hidden = total > 0;
+  document.querySelector("#contagem").textContent = palavras.length ? `${total} de ${itens.length}` : "";
 }
+filtro.addEventListener("input", filtrar);
+document.querySelector("#limpar").addEventListener("click", () => {
+  filtro.value = "";
+  filtrar();
+  filtro.focus();
+});
